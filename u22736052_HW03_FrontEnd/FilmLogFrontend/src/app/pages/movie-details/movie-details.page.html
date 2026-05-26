@@ -1,0 +1,50 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button></ion-back-button>
+    </ion-buttons>
+    <ion-title>Movie Details</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div *ngIf="movie" class="details-container">
+    <div class="poster-section">
+      <img [src]="movie.poster" (error)="handleMissingImage($event)">
+    </div>
+
+    <div class="info-section">
+      <h2>{{ movie.title }}</h2>
+      <p class="year">{{ movie.year }}</p>
+      <p class="rated">{{ movie.rated }}</p>
+      <p class="runtime">{{ movie.runtime }}</p>
+      
+      <div class="genre-section">
+        <span class="genre-tag">{{ movie.genre }}</span>
+      </div>
+
+      <div class="plot-section">
+        <h3>Plot</h3>
+        <p>{{ movie.plot }}</p>
+      </div>
+
+      <div class="cast-section">
+        <h3>Cast</h3>
+        <p>{{ movie.actors }}</p>
+      </div>
+
+      <div class="director-section">
+        <h3>Director</h3>
+        <p>{{ movie.director }}</p>
+      </div>
+
+      <div class="action-buttons">
+        <ion-button expand="block" (click)="addToWatchlist()">Add to Watchlist</ion-button>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="!movie" class="loading-state">
+    <p>Loading movie details...</p>
+  </div>
+</ion-content>

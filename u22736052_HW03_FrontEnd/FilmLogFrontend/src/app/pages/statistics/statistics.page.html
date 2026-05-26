@@ -1,0 +1,49 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Statistics</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div *ngIf="!loading; else loadingState">
+    <div class="stats-summary">
+      <div class="stat-card">
+        <h3>{{ totalWatched }}</h3>
+        <p>Movies Watched</p>
+      </div>
+      <div class="stat-card">
+        <h3>{{ totalWatchlist }}</h3>
+        <p>In Watchlist</p>
+      </div>
+    </div>
+
+    <div class="chart-section">
+      <h3>Top 6 Genres</h3>
+      <canvas id="genreChart"></canvas>
+    </div>
+
+    <div class="chart-section">
+      <h3>Movies Per Year</h3>
+      <canvas id="yearChart"></canvas>
+    </div>
+
+    <div class="table-section">
+      <h3>Recent Watched Movies</h3>
+      <ion-list>
+        <ion-item *ngFor="let movie of recentMovies">
+          <ion-label>
+            <h4>{{ movie.title || movie['#TITLE'] || movie.Title }}</h4>
+            <p>{{ movie.year || movie['#YEAR'] || movie.Year }} | Watched {{ movie.timesWatched || movie.TimesWatched || 1 }} times</p>
+          </ion-label>
+        </ion-item>
+      </ion-list>
+      <p *ngIf="recentMovies.length === 0" class="empty-text">No movies watched yet</p>
+    </div>
+  </div>
+
+  <ng-template #loadingState>
+    <div class="loading-container">
+      <p>Loading statistics...</p>
+    </div>
+  </ng-template>
+</ion-content>

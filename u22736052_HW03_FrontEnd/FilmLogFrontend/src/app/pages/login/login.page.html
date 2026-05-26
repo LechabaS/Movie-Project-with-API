@@ -1,0 +1,31 @@
+<ion-content class="ion-padding">
+  <div class="login-container">
+    <div class="hero-section">
+      <div class="logo-circle">
+        <ion-icon name="film-outline" size="large"></ion-icon>
+      </div>
+      <h1>FilmLog</h1>
+      <p>Your personal cinema diary</p>
+    </div>
+
+    <div class="input-group">
+      <ion-item lines="none" class="custom-input">
+        <ion-icon name="mail-outline" slot="start" color="medium"></ion-icon>
+        <ion-input [(ngModel)]="email" placeholder="Email" type="email"></ion-input>
+      </ion-item>
+
+      <ion-item lines="none" class="custom-input">
+        <ion-icon name="lock-closed-outline" slot="start" color="medium"></ion-icon>
+        <ion-input [(ngModel)]="password" placeholder="Password" type="password"></ion-input>
+      </ion-item>
+    </div>
+
+    <ion-button expand="block" class="login-btn" (click)="login()">
+      GET STARTED
+    </ion-button>
+
+    <div class="signup-link">
+      <p>New here? <span (click)="signUp()">Create Account</span></p>
+    </div>
+  </div>
+</ion-content>

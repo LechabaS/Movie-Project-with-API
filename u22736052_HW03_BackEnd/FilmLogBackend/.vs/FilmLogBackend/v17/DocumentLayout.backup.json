@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sello\\u22736052_HW03_BackEnd\\FilmLogBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B784591A-449E-40C9-85DD-7DFB10FD2E46}|FilmLogBackend\\FilmLogBackend.csproj|c:\\users\\sello\\u22736052_hw03_backend\\filmlogbackend\\filmlogbackend\\tests\\moviescontrollertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784591A-449E-40C9-85DD-7DFB10FD2E46}|FilmLogBackend\\FilmLogBackend.csproj|solutionrelative:filmlogbackend\\tests\\moviescontrollertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784591A-449E-40C9-85DD-7DFB10FD2E46}|FilmLogBackend\\FilmLogBackend.csproj|c:\\users\\sello\\u22736052_hw03_backend\\filmlogbackend\\filmlogbackend\\controllers\\watchedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784591A-449E-40C9-85DD-7DFB10FD2E46}|FilmLogBackend\\FilmLogBackend.csproj|solutionrelative:filmlogbackend\\controllers\\watchedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784591A-449E-40C9-85DD-7DFB10FD2E46}|FilmLogBackend\\FilmLogBackend.csproj|c:\\users\\sello\\u22736052_hw03_backend\\filmlogbackend\\filmlogbackend\\controllers\\watchlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784591A-449E-40C9-85DD-7DFB10FD2E46}|FilmLogBackend\\FilmLogBackend.csproj|solutionrelative:filmlogbackend\\controllers\\watchlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784591A-449E-40C9-85DD-7DFB10FD2E46}|FilmLogBackend\\FilmLogBackend.csproj|c:\\users\\sello\\u22736052_hw03_backend\\filmlogbackend\\filmlogbackend\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784591A-449E-40C9-85DD-7DFB10FD2E46}|FilmLogBackend\\FilmLogBackend.csproj|solutionrelative:filmlogbackend\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784591A-449E-40C9-85DD-7DFB10FD2E46}|FilmLogBackend\\FilmLogBackend.csproj|c:\\users\\sello\\u22736052_hw03_backend\\filmlogbackend\\filmlogbackend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784591A-449E-40C9-85DD-7DFB10FD2E46}|FilmLogBackend\\FilmLogBackend.csproj|solutionrelative:filmlogbackend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784591A-449E-40C9-85DD-7DFB10FD2E46}|FilmLogBackend\\FilmLogBackend.csproj|c:\\users\\sello\\u22736052_hw03_backend\\filmlogbackend\\filmlogbackend\\migrations\\20260515142938_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784591A-449E-40C9-85DD-7DFB10FD2E46}|FilmLogBackend\\FilmLogBackend.csproj|solutionrelative:filmlogbackend\\migrations\\20260515142938_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 165,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MoviesControllerTest.cs",
+              "DocumentMoniker": "C:\\Users\\sello\\u22736052_HW03_BackEnd\\FilmLogBackend\\FilmLogBackend\\Tests\\MoviesControllerTest.cs",
+              "RelativeDocumentMoniker": "FilmLogBackend\\Tests\\MoviesControllerTest.cs",
+              "ToolTip": "C:\\Users\\sello\\u22736052_HW03_BackEnd\\FilmLogBackend\\FilmLogBackend\\Tests\\MoviesControllerTest.cs",
+              "RelativeToolTip": "FilmLogBackend\\Tests\\MoviesControllerTest.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAIwC8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:08:27.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WatchlistController.cs",
+              "DocumentMoniker": "C:\\Users\\sello\\u22736052_HW03_BackEnd\\FilmLogBackend\\FilmLogBackend\\Controllers\\WatchlistController.cs",
+              "RelativeDocumentMoniker": "FilmLogBackend\\Controllers\\WatchlistController.cs",
+              "ToolTip": "C:\\Users\\sello\\u22736052_HW03_BackEnd\\FilmLogBackend\\FilmLogBackend\\Controllers\\WatchlistController.cs",
+              "RelativeToolTip": "FilmLogBackend\\Controllers\\WatchlistController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwFMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:01:35.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WatchedController.cs",
+              "DocumentMoniker": "C:\\Users\\sello\\u22736052_HW03_BackEnd\\FilmLogBackend\\FilmLogBackend\\Controllers\\WatchedController.cs",
+              "RelativeDocumentMoniker": "FilmLogBackend\\Controllers\\WatchedController.cs",
+              "ToolTip": "C:\\Users\\sello\\u22736052_HW03_BackEnd\\FilmLogBackend\\FilmLogBackend\\Controllers\\WatchedController.cs",
+              "RelativeToolTip": "FilmLogBackend\\Controllers\\WatchedController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAowF0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:01:33.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "C:\\Users\\sello\\u22736052_HW03_BackEnd\\FilmLogBackend\\FilmLogBackend\\Controllers\\MoviesController.cs",
+              "RelativeDocumentMoniker": "FilmLogBackend\\Controllers\\MoviesController.cs",
+              "ToolTip": "C:\\Users\\sello\\u22736052_HW03_BackEnd\\FilmLogBackend\\FilmLogBackend\\Controllers\\MoviesController.cs",
+              "RelativeToolTip": "FilmLogBackend\\Controllers\\MoviesController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:01:32.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\sello\\u22736052_HW03_BackEnd\\FilmLogBackend\\FilmLogBackend\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FilmLogBackend\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\sello\\u22736052_HW03_BackEnd\\FilmLogBackend\\FilmLogBackend\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FilmLogBackend\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwEwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T14:01:30.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260515142938_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\sello\\u22736052_HW03_BackEnd\\FilmLogBackend\\FilmLogBackend\\Migrations\\20260515142938_InitialCreate.cs",
+              "RelativeDocumentMoniker": "FilmLogBackend\\Migrations\\20260515142938_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\sello\\u22736052_HW03_BackEnd\\FilmLogBackend\\FilmLogBackend\\Migrations\\20260515142938_InitialCreate.cs",
+              "RelativeToolTip": "FilmLogBackend\\Migrations\\20260515142938_InitialCreate.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAiwHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T14:29:38.379Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

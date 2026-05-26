@@ -1,0 +1,40 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Watched</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div *ngIf="loading" class="loading-center">
+    <ion-spinner name="crescent"></ion-spinner>
+    <p>Loading your watched list...</p>
+  </div>
+
+  <div *ngIf="!loading && watchedList.length === 0" class="empty-state">
+    <ion-icon name="checkmark-done-circle-outline" size="large"></ion-icon>
+    <h3>No watched movies yet</h3>
+    <p>Movies you watch will appear here</p>
+    <ion-button routerLink="/tabs/tab1" fill="outline">Discover Movies</ion-button>
+  </div>
+
+  <div *ngIf="!loading && watchedList.length > 0" class="watched-items">
+    <div class="watched-item" *ngFor="let movie of watchedList">
+      <div class="item-poster">
+        <img [src]="movie.poster" (error)="handleImageError($event)">
+      </div>
+      <div class="item-details">
+        <h4>{{ movie.title }}</h4>
+        <p>{{ movie.year }}</p>
+        <div class="watch-count">
+          <ion-icon name="eye-outline"></ion-icon>
+          <span>Watched {{ movie.timesWatched || 1 }} time(s)</span>
+        </div>
+      </div>
+      <div class="item-actions">
+          <ion-button fill="clear" color="danger" (click)="removeFromWatched(movie.imdbId)">
+          <ion-icon name="trash-outline" slot="icon-only"></ion-icon>
+        </ion-button>
+      </div>
+    </div>
+  </div>
+</ion-content>

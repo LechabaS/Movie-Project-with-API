@@ -1,0 +1,39 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Discover</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="search-section">
+    <ion-searchbar
+      [(ngModel)]="searchTerm"
+      (ionInput)="onSearchChange()"
+      placeholder="Search for a movie..."
+      debounce="500">
+    </ion-searchbar>
+  </div>
+
+  <div *ngIf="loading" class="loading-center">
+    <ion-spinner name="crescent"></ion-spinner>
+    <p>Loading movies...</p>
+  </div>
+
+  <div *ngIf="!loading && movies.length === 0" class="empty-state">
+    <ion-icon name="film-outline" size="large"></ion-icon>
+    <h3>No movies found</h3>
+    <p>Try searching for a movie title</p>
+  </div>
+
+  <div *ngIf="!loading && movies.length > 0" class="movies-grid">
+    <div class="movie-item" *ngFor="let movie of movies" (click)="viewDetails(movie)">
+      <div class="movie-poster">
+        <img [src]="movie.poster" (error)="handleImageError($event)">
+      </div>
+      <div class="movie-info">
+        <h4>{{ movie.title }}</h4>
+        <p>{{ movie.year }}</p>
+      </div>
+    </div>
+  </div>
+</ion-content>

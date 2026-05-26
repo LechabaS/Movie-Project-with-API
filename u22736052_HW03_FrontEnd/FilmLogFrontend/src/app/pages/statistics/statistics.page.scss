@@ -1,0 +1,81 @@
+.stats-top {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+
+  .stat-item {
+    flex: 1;
+    background: linear-gradient(135deg, #1a1a3a, #0a0a2a);
+    border-radius: 16px;
+    padding: 20px 15px;
+    text-align: center;
+    border: 1px solid #ff6b35;
+
+    h3 {
+      font-size: 32px;
+      font-weight: 700;
+      margin: 0;
+      color: #ff6b35;
+    }
+
+    p {
+      margin: 8px 0 0;
+      color: #8888aa;
+      font-size: 14px;
+    }
+  }
+}
+
+.chart-block {
+  margin-bottom: 30px;
+  background: #1a1a3a;
+  border-radius: 16px;
+  padding: 15px;
+
+  h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #ff6b35;
+    font-weight: 600;
+  }
+
+  canvas {
+    max-height: 280px;
+    width: 100%;
+  }
+}
+
+.table-block {
+  margin-bottom: 30px;
+  background: #1a1a3a;
+  border-radius: 16px;
+  padding: 15px;
+
+  h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #ff6b35;
+    font-weight: 600;
+  }
+}
+
+.empty-msg {
+  text-align: center;
+  color: #8888aa;
+  padding: 20px;
+  font-style: italic;
+}
+
+.loading-area {
+  text-align: center;
+  margin-top: 80px;
+
+  p {
+    color: #8888aa;
+  }
+}
+
+ion-content {
+  --background: #0a0a2a;
+  --color: #ffffff;
+}
